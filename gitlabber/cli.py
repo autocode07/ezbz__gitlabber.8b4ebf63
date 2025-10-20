@@ -53,15 +53,8 @@ def split(arg):
     return arg.split(",") if arg != "" else None
 
 def config_logging(args):
-    if args.verbose:
-        handler = logging.StreamHandler(sys.stdout)
-        logging.root.handlers = []
-        handler.setFormatter(logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s'))
-        logging.root.addHandler(handler)
-        level = logging.ERROR if args.print else logging.DEBUG
-        logging.root.setLevel(level)
-        log.debug("verbose=[%s], print=[%s], log level set to [%s] level", args.verbose, args.print, level)
-        os.environ["GIT_PYTHON_TRACE"] = 'full'
+    """TODO: Implement this function"""
+    pass
 
 
 def parse_args(argv=None):
